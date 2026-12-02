@@ -22,7 +22,7 @@
 #include <semphr.h>
 #include <task.h>
 
-/* Semaphore defined in tasks.h (included only by main.c) */
+/* Semaphore defined in tasks.h */
 extern SemaphoreHandle_t xMidiSemaphoreHandle;
 extern StaticSemaphore_t xMidiSemaphoreStatic;
 
