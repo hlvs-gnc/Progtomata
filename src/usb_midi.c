@@ -15,14 +15,14 @@
 #include "usbd_midi.h"
 #include "midi_ringbuf.h"
 
-#include <progtomata_system.h>
+#include <progtomata_sys.h>
 #include <trice.h>
 
 #include <FreeRTOS.h>
 #include <semphr.h>
 #include <task.h>
 
-/* Semaphore defined in tasks.h (included only by main.c) */
+/* Semaphore defined in tasks.h */
 extern SemaphoreHandle_t xMidiSemaphoreHandle;
 extern StaticSemaphore_t xMidiSemaphoreStatic;
 
