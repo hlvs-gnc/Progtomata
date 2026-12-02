@@ -109,11 +109,11 @@ if(BUILD_EMBEDDED)
     set(TRICE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/trice/src)
     file(GLOB TRICE_SRC ${TRICE_DIR}/*.c)
 
-    include_directories(${TRICE_DIR})
+    include_directories(${TRICE_CFG} ${TRICE_DIR}/default_conf)
 
     add_library(trice STATIC ${TRICE_SRC})
 
-    target_include_directories(trice PUBLIC ${TRICE_DIR})
+    target_include_directories(trice PUBLIC ${TRICE_CFG})
 
     target_link_libraries(trice PUBLIC core)
 endif()

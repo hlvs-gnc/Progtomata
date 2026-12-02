@@ -18,6 +18,7 @@ if(BUILD_EMBEDDED)
         ${PROJECT_SOURCE_DIR}/lib/audio_codec
         ${PROJECT_SOURCE_DIR}/lib/sound_bank
         ${PROJECT_SOURCE_DIR}/lib/trice/src
+        ${PROJECT_SOURCE_DIR}/lib/trice/src/default_conf
         ${PROJECT_SOURCE_DIR}/lib/Tonbandgerat/tband/src)
 
     # Link the library with FreeRTOS kernel, STM32 framework, and hardware platform definitions

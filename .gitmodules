@@ -7,3 +7,6 @@
 [submodule "lib/Tonbandgerat"]
 	path = lib/Tonbandgerat
 	url = https://github.com/schilkp/Tonbandgeraet.git
+[submodule "lib/trice"]
+	path = lib/trice
+	url = https://github.com/rokath/trice.git
