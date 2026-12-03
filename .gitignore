@@ -20,4 +20,4 @@ cppcheck-result.xml
 *.bin
 
 # Wizardry
-wizardry/*
+wizardry/
